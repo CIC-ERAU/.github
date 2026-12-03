@@ -1,5 +1,5 @@
-<div align="center" style="list-style: none">
-    <ul>
+<div align="center">
+    <ul style="list-style: none">
         <summary>
           <h1>
             Cyber Intelligence Club
